@@ -1,8 +1,8 @@
 class Skein < Formula
   desc "Terminal that shows which coding agent needs you"
   homepage "https://skein.synode.dev"
-  url "https://github.com/benklingeler/skein/releases/download/v0.1/Skein-0.1.tar.gz"
-  sha256 "46eeea68aec8e20aca8d5217511d4ba74dcf4b4b46cb43878d748c28c2cc7dce"
+  url "https://github.com/benklingeler/skein/releases/download/v0.2/Skein-0.2.tar.gz"
+  sha256 "cb63e1303cec3800e8a2bb7699afb78eefa9c5f7c2eb52d2b6f436529274be15"
   license "MIT"
 
   depends_on :macos
