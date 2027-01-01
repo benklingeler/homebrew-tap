@@ -1,8 +1,8 @@
 class Pond < Formula
   desc "Animated pixel pond with ducks as wallpaper and screen saver"
   homepage "https://github.com/benklingeler/pond"
-  url "https://github.com/benklingeler/pond/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "de7b1521570bb387dea93dd0d74c8da2b92b6a02b1bccf5c947954e8ce134124"
+  url "https://github.com/benklingeler/pond/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "e8746dd11328933ee95f63b172f20fae1be51ceee6adaedaaedb27eede717ba3"
   license "MIT"
 
   depends_on arch: :arm64
