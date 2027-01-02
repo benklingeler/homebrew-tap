@@ -1,8 +1,8 @@
 class Pond < Formula
   desc "Animated pixel pond with ducks as wallpaper and screen saver"
   homepage "https://github.com/benklingeler/pond"
-  url "https://github.com/benklingeler/pond/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "aa24892214f30d75a6dfd93642e9175b041622db0f77ae3bc570a076b89971b1"
+  url "https://github.com/benklingeler/pond/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "d053374c6bbac2b920f5b314bbb2e27072dfcb0b1de388cedb72bd9c648135bb"
   license "MIT"
 
   depends_on arch: :arm64
@@ -41,7 +41,7 @@ class Pond < Formula
       Install the screen saver, and update it after an upgrade, with:
         pond saver
 
-      While Pond runs, it replaces your wallpaper with a plain picture. Quit it
+      While Pond runs, it replaces your wallpaper with a still picture. Quit it
       from the duck in the menu bar before you upgrade or uninstall, and it puts
       your wallpaper back.
     EOS
